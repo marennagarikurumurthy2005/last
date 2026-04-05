@@ -363,10 +363,6 @@
     font-size: clamp(2rem, 9vw, 3rem);
   }
 
-  .roll-input {
-    grid-template-columns: 1fr;
-  }
-
   .detail-pill {
     flex-direction: column;
     align-items: flex-start;
@@ -375,7 +371,7 @@
   .reveal-screen {
     min-height: calc(100vh - 36px);
     grid-template-columns: 1fr;
-    align-items: end;
+    align-items: center;
     padding: 26px 12px 22px;
   }
 
@@ -482,6 +478,16 @@
   .roll-prefix {
     min-height: 54px;
     border-radius: 16px;
+  }
+
+  .roll-input {
+    grid-template-columns: minmax(0, 1.5fr) minmax(96px, 0.85fr);
+    gap: 10px;
+  }
+
+  .roll-prefix {
+    padding: 0 14px;
+    font-size: 0.95rem;
   }
 
   .slam-form,
